@@ -1,7 +1,6 @@
 ---
 name: commit-message
 description: Generates concise, intent-driven Git commit messages in imperative mood. Use when the user asks to create, write, draft, make, generate, or suggest a commit message, says "commit these changes" or "what should I commit?", or asks for help with a Git commit.
-allowed-tools: Bash(git status:*), Bash(git diff:*)
 metadata:
   author: Lucas Yang
   version: "2026.08.20"
