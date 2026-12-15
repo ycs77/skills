@@ -55,8 +55,13 @@
       "name": "pstack-skills",
       "source": "./",
       "skills": [
+        "./skills/blast-radius",
         "./skills/create-verification-skill",
-        "./skills/maintain-verification-skill"
+        "./skills/how",
+        "./skills/maintain-verification-skill",
+        "./skills/statechart",
+        "./skills/unslop",
+        "./skills/why"
       ]
     }
   ]

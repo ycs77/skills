@@ -52,8 +52,13 @@ export const vendors: Record<string, VendorSkillMeta> = {
     source: 'https://github.com/cursor/plugins',
     skillsPath: 'pstack/skills',
     skills: {
+      'blast-radius': 'blast-radius',
       'create-verification-skill': 'create-verification-skill',
+      how: 'how',
       'maintain-verification-skill': 'maintain-verification-skill',
+      statechart: 'statechart',
+      unslop: 'unslop',
+      why: 'why',
     },
   },
 }
