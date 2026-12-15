@@ -28,7 +28,7 @@ npx -y skills@latest add ycs77/skills -s '*' -g
 
 ### Vendored Skills
 
-Synced from external repositories that maintain their own skills.
+[Matt Pocock’s skills](https://github.com/mattpocock/skills) help turn ideas into specs, break work into tickets, and implement and review changes.
 
 | Skill | Description | Source |
 |-------|-------------|--------|
@@ -56,6 +56,18 @@ Synced from external repositories that maintain their own skills.
 | [writing-great-skills](skills/writing-great-skills) | Write predictable agent skills using proven principles and patterns | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [grilling](skills/grilling) | Run a structured interview to stress-test a plan or design | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [retro](skills/retro) | Review coding sessions to improve the agent's tools and guidance | [mattpocock/skills](https://github.com/mattpocock/skills) |
+
+[Cursor’s pstack skills](https://github.com/cursor/plugins/tree/main/pstack) help explain how code works, assess the impact of changes, and verify behavior.
+
+| Skill | Description | Source |
+|-------|-------------|--------|
+| [blast-radius](skills/blast-radius) | Identify what a change could break and verify key assumptions by running the code | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
+| [create-verification-skill](skills/create-verification-skill) | Create a project-specific skill to verify behavior through user workflows | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
+| [how](skills/how) | Explain how a subsystem works and where responsibilities belong | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
+| [maintain-verification-skill](skills/maintain-verification-skill) | Audit and update a verification skill and its feature map against the running app | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
+| [statechart](skills/statechart) | Check a TLA+ model for rule violations and visualize state transitions in Mermaid | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
+| [unslop](skills/unslop) | Remove telltale AI phrasing from writing | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
+| [why](skills/why) | Trace design decisions and tradeoffs back to their supporting evidence | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
 
 ## Generate Skills
 
