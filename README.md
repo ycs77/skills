@@ -23,6 +23,7 @@ npx -y skills@latest add ycs77/skills -s '*' -g
 | [no-verify](./skills/no-verify/SKILL.md) | Skip verification steps; only linting, typechecks, and formatting are allowed |
 | [scan-repo](./skills/scan-repo/SKILL.md) | Security scan of GitHub open source projects |
 | [scan-skill](./skills/scan-skill/SKILL.md) | Security auditing tool for scanning skills |
+| [upgrade-laravel](./skills/upgrade-laravel/SKILL.md) | Upgrade Laravel apps to the latest minor or next major version |
 | [write-social-post](./skills/write-social-post/SKILL.md) | Write strategic social media posts for articles, trends, news, or tech commentary |
 | [ycs77-vue](./skills/ycs77-vue/SKILL.md) | Lucas Yang's Vue 3 conventions |
 

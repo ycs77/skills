@@ -14,6 +14,7 @@
         "./skills/no-verify",
         "./skills/scan-repo",
         "./skills/scan-skill",
+        "./skills/upgrade-laravel",
         "./skills/write-social-post",
         "./skills/ycs77-vue"
       ]

@@ -72,6 +72,7 @@ export const manual = [
   'no-verify',
   'scan-repo',
   'scan-skill',
+  'upgrade-laravel',
   'write-social-post',
   'ycs77-vue',
 ]
