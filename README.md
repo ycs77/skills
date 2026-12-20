@@ -24,7 +24,7 @@ npx -y skills@latest add ycs77/skills -s '*' -g
 | [scan-repo](./skills/scan-repo/SKILL.md) | Security scan of GitHub open source projects |
 | [scan-skill](./skills/scan-skill/SKILL.md) | Security auditing tool for scanning skills |
 | [upgrade-laravel](./skills/upgrade-laravel/SKILL.md) | Upgrade Laravel applications cleanly |
-| [write-social-post](./skills/write-social-post/SKILL.md) | Write strategic social media posts for articles, trends, news, or tech commentary |
+| [write-social-post](./skills/write-social-post/SKILL.md) | Write conversational tech share posts |
 | [ycs77-vue](./skills/ycs77-vue/SKILL.md) | Lucas Yang's Vue 3 conventions |
 
 ### Vendored Skills
