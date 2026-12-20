@@ -47,7 +47,6 @@
         "./skills/handoff",
         "./skills/to-questionnaire",
         "./skills/teach",
-        "./skills/wait-what",
         "./skills/writing-for-agents",
         "./skills/grilling"
       ]

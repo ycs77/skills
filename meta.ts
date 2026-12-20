@@ -43,7 +43,6 @@ export const vendors: Record<string, VendorSkillMeta> = {
       'productivity/handoff': 'handoff',
       'productivity/to-questionnaire': 'to-questionnaire',
       'productivity/teach': 'teach',
-      'productivity/wait-what': 'wait-what',
       'productivity/writing-for-agents': 'writing-for-agents',
       'productivity/grilling': 'grilling',
     },

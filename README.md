@@ -57,7 +57,6 @@ Synced from external repositories that maintain their own skills.
 | [handoff](skills/handoff) | Compact the conversation into a handoff document for another agent | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [to-questionnaire](skills/to-questionnaire) | Turn an unanswered decision into a discovery questionnaire for someone else | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [teach](skills/teach) | Teach the user a new skill or concept within the workspace | [mattpocock/skills](https://github.com/mattpocock/skills) |
-| [wait-what](skills/wait-what) | Ask the agent to re-pitch its last message in simpler technical English | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [writing-for-agents](skills/writing-for-agents) | Write clear, predictable documents and skills for AI agents | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [grilling](skills/grilling) | Run a structured interview to stress-test a plan or design | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | [blast-radius](skills/blast-radius) | Identify what a change could break and verify key assumptions by running the code | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) |
